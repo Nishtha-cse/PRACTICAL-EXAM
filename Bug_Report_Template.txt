@@ -1,0 +1,33 @@
+INTERNAL PRACTICAL EXAM — BUG REPORT
+
+Enrollment No.:
+Student Name:
+Assigned Task: Task 1 - Student Registration
+Date:
+
+Instructions:
+For each correction, briefly state the original problem, your correction,
+and why the correction was required. Keep the explanation precise.
+
+---------------------------------------------------------------------------
+Bug No. | Level | Error / Problem Found | Correction Made | Reason
+---------------------------------------------------------------------------
+1.  simple   background-color #f2f2f2;   background-color : #f2f2f2;  css use : between property and value
+2.  simple  .student-title      #student-title      student-title is id type so # is used rather than '.'
+3.  simple   studentForm {      #studentForm        as studentForm is not element selector so can't written only name it is id selector           
+4.  simple   padding = 20px;    padding : 20px;     css uses : between property and value
+5.  simple   <button type="submit" onclick="submitStudent()"    <button type="submit" onclick="showStudent()">
+6.  medium   <input type="text" id="studentname">   <input type="text" id="studentName">    ID's are case sensitive name if id was written wrong
+7.  medium   <input type="text" id="studentname">   <input type="email" id="email">     type="email" is designed for email input.
+8.  medium   <input type="text" id="dob">   <input type="text" id="dob">    type=date is given in our HTML5 function but given type is text.
+9.  medium   if (name == "" && email == "")   if (name.trim() == "" || email.trim() == "" || course == "")
+10. medium   document.getElementById("result")  document.getElementById("resultBox")    id name is resultBox but while printing getElementById written is result
+11. hard    var choice =                                         var choice =  
+            confirm("Do you want to cancel registration?");        confirm("Do you want to cancel registration?");
+            if (choice == true)                                    if (!choice) {
+            alert("Registration successful");                           return false;
+            }
+12. hard
+13. hard
+14. hard 
+15. hard    
